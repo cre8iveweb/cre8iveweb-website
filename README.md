@@ -3,8 +3,6 @@
 Premium, customer-friendly agency website for **Cre8iveWeb** (Dhaka, Bangladesh).
 Official email: **info.cre8iveweb@gmail.com** · Phone/WhatsApp: **+880 1601-788848** (from Facebook Page; WhatsApp use to confirm) · Facebook: https://www.facebook.com/cre8iveweb/
 
-> Note: the old domain `cre8iveweb.pro.bd` is dropped and must not be used anywhere.
-
 ## Tech (100% free)
 Plain HTML + CSS + JavaScript — no build step, no backend, no database.
 - **GitHub** — source code (free)
